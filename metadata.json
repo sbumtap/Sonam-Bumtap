@@ -1,0 +1,5 @@
+{
+  "name": "Bhutanese Archery Game",
+  "description": "A simple web-based game simulating the traditional Bhutanese sport of archery. Two teams take turns shooting at targets 100 meters apart, scoring points for hits. The first team to reach 25 points wins.",
+  "requestFramePermissions": []
+}
